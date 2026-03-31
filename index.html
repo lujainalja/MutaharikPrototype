@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>متحرك | Mutaharik - AI Tutor for Rural Students</title>
+<link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+
+<div class="stars" id="stars"></div>
+
+
+
+<div class="app">
+  <div class="header">
+    <div class="logo-area">
+      <div class="logo-icon">🎓</div>
+      <div class="logo-text">
+        <div class="logo-ar">متحرك</div>
+      </div>
+    </div>
+    <div class="status-badges">
+      <div class="badge badge-offline"><div class="badge-dot"></div> Offline Ready</div>
+      <div class="badge badge-grade">الصف ٩</div>
+    </div>
+  </div>
+
+  <div class="profile-card">
+    <div class="avatar">👦</div>
+    <div class="profile-info">
+      <div class="profile-name">أحمد الغامدي </div>
+      <div class="profile-location">📍 ثول</div>
+      <div class="progress-section">
+        <div class="progress-label">
+          <span>مستوى الرياضيات</span>
+          <span style="font-family: 'Space Mono', monospace; color: var(--accent-soft)" id="levelDisplay">67%</span>
+        </div>
+        <div class="progress-bar"><div class="progress-fill" id="progressBar"></div></div>
+      </div>
+      <div class="xp-badges">
+        <div class="xp-badge">🔥 <span id="streakDisplay">٧</span> أيام متتالية</div>
+        <div class="xp-badge">⭐ <span id="pointsDisplay">٢٤٠</span> نقطة</div>
+        <div class="xp-badge">🏅 <span id="badgeDisplay">المتعلم الصبور</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="subjects-row">
+    <div class="subject-pill active" onclick="selectSubject(this, 'math')"><span class="subject-icon">📐</span> رياضيات</div>
+    <div class="subject-pill" onclick="selectSubject(this, 'science')"><span class="subject-icon">🔭</span> علوم</div>
+    <div class="subject-pill" onclick="selectSubject(this, 'arabic')"><span class="subject-icon">📖</span> لغة عربية</div>
+    <div class="subject-pill" onclick="selectSubject(this, 'geo')"><span class="subject-icon">🗺️</span> جغرافيا</div>
+    <div class="subject-pill" onclick="selectSubject(this, 'english')"><span class="subject-icon">🌐</span> إنجليزية</div>
+  </div>
+
+  <div class="adapt-bar">
+    <div class="adapt-icon">🧠</div>
+    <div class="adapt-text">
+      متحرك يتكيف مع أسلوبك التعليمي · الوضع الحالي: <strong id="adaptMode">بصري + خطوة بخطوة</strong>
+    </div>
+    <div class="adapt-level" id="adaptLevel">
+      <div class="level-dot filled"></div><div class="level-dot filled"></div><div class="level-dot filled"></div><div class="level-dot"></div><div class="level-dot"></div>
+    </div>
+  </div>
+
+  <div class="chat-area">
+    <div class="chat-label">MUTAHARIK · ADAPTIVE TUTORING SESSION</div>
+    <div class="messages" id="messages"></div>
+    <div class="quick-actions" id="quickActions">
+      <button class="quick-btn" onclick="sendQuick('اشرح لي خطوة بخطوة')">اشرح خطوة بخطوة</button>
+      <button class="quick-btn" onclick="sendQuick('أعطني مثال من حياتنا')">مثال من حياتنا</button>
+      <button class="quick-btn" onclick="sendQuick('اختبرني بسؤال')">اختبرني الآن</button>
+      <button class="quick-btn" onclick="sendQuick('ما فهمت، ابسّط أكثر')">ابسّط أكثر</button>
+    </div>
+  </div>
+
+  <div class="input-area">
+    <button class="send-btn" onclick="sendMessage()" id="sendBtn">➤</button>
+    <textarea class="input-field" id="userInput" placeholder="اكتب سؤالك هنا... جرب: 2س + 4 = 12" rows="1" onkeydown="handleKey(event)" oninput="autoResize(this)"></textarea>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
